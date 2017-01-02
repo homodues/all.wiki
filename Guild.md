@@ -9,3 +9,9 @@
 5. Commit to origin account.
 6. Send pull request.
 7. Assign another member to review and merge.
+
+## Pull request
+Check the follow options before creating a request:
+1. Reviewer, at least one.
+2. Assignees, mostly are self.
+3. Labels, at least one tag for the project type.
